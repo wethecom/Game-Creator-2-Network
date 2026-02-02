@@ -30,8 +30,10 @@ All player input that affects gameplay needs to go through a network helper to e
 
 1. Import Game Creator 2
 2. Import FishNet
-3. Import this package
+3. Import this package into `Assets/Plugins/` folder
 4. Add the PVP scene to your build
+
+> **Important:** Files must be in the `Plugins` folder for proper compilation order.
 
 ## License
 
